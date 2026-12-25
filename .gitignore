@@ -40,6 +40,10 @@ backend/.venv/
 # Frontend environment files
 frontend/.env.*
 
+# Keep safe environment templates
+!backend/.env.example
+!frontend/.env.example
+
 # Generated files
 *.db
 *.db-journal
@@ -50,6 +54,8 @@ dist/
 .terraform/
 *.tfstate
 *.tfstate.*
+*.tfplan
+*.backup
 terraform.tfvars
 *.auto.tfvars
 
